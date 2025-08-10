@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPI Upraisel Web App - The Complete Incremental Upraisel for People, Payroll & Benefits</title>
+
+  <!-- Material UI CSS -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/@mui/material@5.15.0/umd/material-ui.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Primary Navigation">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#" aria-label="SPI Upraisel Home">
+          <img
+            src="https://cdn-ilcppnp.nitrocdn.com/VJUDzNiIQQCXLCqyIEYzoTTtNkzGtUWA/assets/images/optimized/rev-b858965/www.trainingatsoftpro.com/wp-content/uploads/2025/01/spilogo-1.png"
+            alt="SPI Upraisel Logo"
+          />
+          <h1 class="sr-only">SPI Upraisel</h1>
+        </a>
+      </div>
+      <button
+        class="mobile-menu-toggle"
+        id="mobile-toggle"
+        aria-controls="nav-menu"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="material-icons">menu</span>
+      </button>
+      <div class="nav-menu" id="nav-menu" role="menu">
+        <a href="#" class="nav-link" data-page="home" role="menuitem" tabindex="0">Home</a>
+        <a href="#" class="nav-link" data-page="solutions" role="menuitem" tabindex="0">Solutions</a>
+        <a href="#" class="nav-link" data-page="pricing" role="menuitem" tabindex="0">Pricing</a>
+        <a href="#" class="nav-link" data-page="about" role="menuitem" tabindex="0">About</a>
+        <div class="nav-buttons">
+          <button class="nav-btn nav-btn-outline" data-page="login" type="button">Login</button>
+          <button class="nav-btn nav-btn-primary" data-page="signup" type="button">Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Home Page -->
+    <section class="page active" id="home-page" role="region" aria-label="Home Page">
+      <!-- Hero Section -->
+      <section class="hero" aria-label="Hero Section">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h2>See why 34,000+ businesses love working with SPI Upraisel for everyone</h2>
+              <p>
+                The all-in-one HR platform that brings people, payroll, time, and benefits together in one place—so you can focus on what matters most.
+              </p>
+              <button class="cta-button" data-page="signup" type="button">Get Started Free</button>
+              <div class="hero-stats" role="list">
+                <div class="stat-item" role="listitem">
+                  <div class="stat-number">4.4★</div>
+                  <div class="stat-label">2,344 reviews</div>
+                </div>
+                <div class="stat-item" role="listitem">
+                  <div class="stat-number">150+</div>
+                  <div class="stat-label">countries</div>
+                </div>
+              </div>
+            </div>
+            <div class="page-hero-image">
+              <img
+                src="https://trainingatsoftpronoida.com/Content/image/course/FSJava.jpg"
+                alt="Diverse team in modern office workspace"
+                height="450"
+                width="750"
+                style="margin-top: -30px"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews -->
+      <section class="reviews" aria-label="Customer Reviews">
+        <div class="container">
+          <h2>What our customers say</h2>
+          <div class="reviews-grid">
+            <article class="review-card" aria-label="Review from Trainee 1">
+              <div class="rating" aria-hidden="true">★★★★★</div>
+              <p>
+                "SPI Upraisel is extremely user friendly. Their customer service is the best and I love the Employee Satisfaction Survey!"
+              </p>
+              <div class="author">
+                <strong>Trainee 1</strong>
+                <span>HR Manager at Nardone Electrical Corporation</span>
+              </div>
+            </article>
+            <article class="review-card" aria-label="Review from Trainee 2">
+              <div class="rating" aria-hidden="true">★★★★★</div>
+              <p>
+                "I now have one platform where I get all the information I need both as the HR Manager and as an employee."
+              </p>
+              <div class="author">
+                <strong>Trainee 2</strong>
+                <span>HR Manager</span>
+              </div>
+            </article>
+            <article class="review-card" aria-label="Review from Trainee 3">
+              <div class="rating" aria-hidden="true">★★★★★</div>
+              <p>
+                "We have saved hundreds of hours not having to do simple processes manually."
+              </p>
+              <div class="author">
+                <strong>Trainee 3</strong>
+                <span>HR Coordinator at Jones & DeMille Engineering, Inc.</span>
+              </div>
+            </article>
+            <article class="review-card" aria-label="Review from Trainee 4">
+              <div class="rating" aria-hidden="true">★★★★★</div>
+              <p>
+                "Onboarding and offboarding is automated. Performance Management reviews are simple. It makes us look great in HR ;)"
+              </p>
+              <div class="author">
+                <strong>Trainee 4</strong>
+                <span>Global Head of HR & Talent at Etika</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Announcements -->
+      <section class="announcements" aria-label="Announcements">
+        <div class="container">
+          <h2>BambooHR Announcements</h2>
+          <div class="announcements-grid">
+            <article class="announcement-card" aria-label="New Feature Announcement">
+              <div class="card-header">
+                <span class="badge">New Feature</span>
+              </div>
+              <h3>Build a Smarter Compensation Strategy</h3>
+              <p>
+                Simplify your entire pay process—from benchmarking to planning and approvals—with BambooHR® Compensation Management.
+              </p>
+            </article>
+            <article class="announcement-card" aria-label="Global Expansion Announcement">
+              <div class="card-header">
+                <span class="badge global">Global Expansion</span>
+              </div>
+              <h3>Hire Globally, Confidently—with BambooHR® Employer of Record</h3>
+              <p>
+                Expand your talent pool and pay a diverse, global workforce with accuracy, compliance, and peace-of-mind.
+              </p>
+            </article>
+            <article class="announcement-card" aria-label="Analytics Announcement">
+              <div class="card-header">
+                <span class="badge analytics">Analytics</span>
+              </div>
+              <h3>Make Smarter Workforce Decisions with Advanced Insights</h3>
+              <p>
+                Our new Custom Dashboards and HR Benchmarks give you the trends and context to drive more strategic people decisions.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features" aria-label="Features">
+        <div class="container">
+          <div class="features-header">
+            <h2>Combine all your HR systems into one platform</h2>
+            <img src="Dark_theme.jpg" alt="" class="" style="width: 1000px; margin-top: -100px" />
+          </div>
+          <div class="features-grid">
+            <article class="feature-card" aria-label="Payroll, Time & Benefits Feature">
+              <div class="feature-icon">
+                <span class="material-icons">payment</span>
+              </div>
+              <h3>Payroll, Time & Benefits</h3>
+              <p>
+                Track hours and manage multi-rate pay, simplify time off requests, streamline benefits enrollment, and run payroll all from a single platform.
+              </p>
+              <ul class="feature-benefits">
+                <li>Multi-rate pay tracking</li>
+                <li>Time off management</li>
+                <li>Benefits enrollment</li>
+                <li>Automated payroll</li>
+              </ul>
+            </article>
+            <article class="feature-card" aria-label="Hiring & Onboarding Feature">
+              <div class="feature-icon">
+                <span class="material-icons">person_add</span>
+              </div>
+              <h3>Hiring & Onboarding</h3>
+              <p>
+                Find, hire, and onboard the best talent quickly. With the powerful BambooHR applicant tracking system and proactive onboarding tasks.
+              </p>
+              <ul class="feature-benefits">
+                <li>Applicant tracking</li>
+                <li>Interview scheduling</li>
+                <li>Onboarding automation</li>
+                <li>New hire tasks</li>
+              </ul>
+            </article>
+            <article class="feature-card" aria-label="HR Data & Reporting Feature">
+              <div class="feature-icon">
+                <span class="material-icons">analytics</span>
+              </div>
+              <h3>HR Data & Reporting</h3>
+              <p>
+                Enjoy your one-stop shop for data management, with instant, pre-built reports, automated workflows, an AI-powered HR assistant.
+              </p>
+              <ul class="feature-benefits">
+                <li>Pre-built reports</li>
+                <li>Custom dashboards</li>
+                <li>AI-powered insights</li>
+                <li>Automated workflows</li>
+              </ul>
+            </article>
+            <article class="feature-card" aria-label="Employee Experience & Performance Feature">
+              <div class="feature-icon">
+                <span class="material-icons">trending_up</span>
+              </div>
+              <h3>Employee Experience & Performance</h3>
+              <p>
+                Build the kind of workplace where your people know you're invested in their happiness and development.
+              </p>
+              <ul class="feature-benefits">
+                <li>Performance reviews</li>
+                <li>Employee surveys</li>
+                <li>Goal tracking</li>
+                <li>Feedback tools</li>
+              </ul>
+            </article>
+            <article class="feature-card highlight" aria-label="Compensation Feature">
+              <div class="feature-icon">
+                <span class="material-icons">account_balance</span>
+              </div>
+              <h3>Compensation <span class="new-badge">New!</span></h3>
+              <p>
+                Take the lead on compensation strategy with access to trusted benchmarking data and advanced planning tools.
+              </p>
+              <ul class="feature-benefits">
+                <li>Salary benchmarking</li>
+                <li>Compensation planning</li>
+                <li>Pay equity analysis</li>
+                <li>Approval workflows</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cost Savings -->
+      <section class="savings" aria-label="Cost Savings">
+        <div class="container">
+          <h2>See how much our customers save</h2>
+          <div class="savings-grid">
+            <article class="saving-card" aria-label="Annual Savings">
+              <div class="saving-amount">$70,000</div>
+              <p>a year in time-savings using pre-built and custom reports</p>
+              <div class="saving-metric">Annual Savings</div>
+            </article>
+            <article class="saving-card" aria-label="Performance Management Savings">
+              <div class="saving-amount">$40,000</div>
+              <p>annually and hundreds of hours with SPI Upraisel Performance Management</p>
+              <div class="saving-metric">Performance Management</div>
+            </article>
+            <article class="saving-card" aria-label="Payroll Efficiency Savings">
+              <div class="saving-amount">$20,000</div>
+              <p>annually and 20 hours a week with SPI Upraisel payroll</p>
+              <div class="saving-metric">Payroll Efficiency</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="faq" aria-label="Frequently Asked Questions">
+        <div class="container">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <article class="faq-item" aria-label="What does SPI Upraisel do?">
+              <div class="faq-question" tabindex="0" role="button" aria-expanded="false" aria-controls="faq1">
+                <h3>What does SPI Upraisel do?</h3>
+                <span class="material-icons">expand_more</span>
+              </div>
+              <div class="faq-answer" id="faq1" hidden>
+                <p>
+                  SPI Upraisel is the complete HR platform that brings all your employee, payroll, time, and benefit information together in one place, giving you the data accuracy, security, and coordination you need to sleep soundly.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item" aria-label="Does SPI Upraisel do payroll?">
+              <div class="faq-question" tabindex="0" role="button" aria-expanded="false" aria-controls="faq2">
+                <h3>Does SPI Upraisel do payroll?</h3>
+                <span class="material-icons">expand_more</span>
+              </div>
+              <div class="faq-answer" id="faq2" hidden>
+                <p>
+                  Yes. SPI Upraisel has its own add-on payroll solution that allows data to flow automatically, reducing the risk of double entry and making payroll runs quick and easy.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item" aria-label="How much does SPI Upraisel cost?">
+              <div class="faq-question" tabindex="0" role="button" aria-expanded="false" aria-controls="faq3">
+                <h3>How much does SPI Upraisel cost?</h3>
+                <span class="material-icons">expand_more</span>
+              </div>
+              <div class="faq-answer" id="faq3" hidden>
+                <p>
+                  SPI Upraisel pricing varies depending on the number of employees at your organization and the features you select. Contact sales for a custom quote.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item" aria-label="How many countries is SPI Upraisel in?">
+              <div class="faq-question" tabindex="0" role="button" aria-expanded="false" aria-controls="faq4">
+                <h3>How many countries is SPI Upraisel in?</h3>
+                <span class="material-icons">expand_more</span>
+              </div>
+              <div class="faq-answer" id="faq4" hidden>
+                <p>
+                  SPI Upraisel serves customers in over 150 countries worldwide.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item" aria-label="Is your support team outsourced?">
+              <div class="faq-question" tabindex="0" role="button" aria-expanded="false" aria-controls="faq5">
+                <h3>Is your support team outsourced?</h3>
+                <span class="material-icons">expand_more</span>
+              </div>
+              <div class="faq-answer" id="faq5" hidden>
+                <p>
+                  No, our support team is entirely in-house to ensure you receive the best service possible.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Solutions Page -->
+    <section class="page" id="solutions-page" role="region" aria-label="Solutions Page" hidden>
+      <section class="page-hero" aria-label="Solutions Hero Section">
+        <div class="container">
+          <h2>HR Solutions for Every Challenge</h2>
+          <p>Discover how SPI Upraisel's comprehensive HR platform addresses your most pressing people management needs.</p>
+          <img
+            src="https://pplx-res.cloudinary.com/image/upload/v1750849174/pplx_project_search_images/a31ba17ee53515df4f31750d60fbcede53400eb1.jpg"
+            alt="HR Management Dashboard"
+            class="page-hero-image"
+          />
+        </div>
+      </section>
+
+      <section class="solutions-grid" aria-label="Solutions Grid">
+        <div class="container">
+          <h2>Complete HR Management Suite</h2>
+          <div class="solution-cards">
+            <article class="solution-card" aria-label="Employee Database Solution">
+              <h3>Employee Database</h3>
+              <p>Centralize all employee information in one secure, accessible location.</p>
+              <ul>
+                <li>Digital employee profiles</li>
+                <li>Document storage</li>
+                <li>Custom fields</li>
+                <li>Reporting capabilities</li>
+              </ul>
+            </article>
+            <article class="solution-card" aria-label="Performance Management Solution">
+              <h3>Performance Management</h3>
+              <p>Drive employee growth with comprehensive performance tracking tools.</p>
+              <ul>
+                <li>Goal setting & tracking</li>
+                <li>Performance reviews</li>
+                <li>360-degree feedback</li>
+                <li>Career development plans</li>
+              </ul>
+            </article>
+            <article class="solution-card" aria-label="Applicant Tracking Solution">
+              <h3>Applicant Tracking</h3>
+              <p>Streamline your hiring process from job posting to onboarding.</p>
+              <ul>
+                <li>Job board integrations</li>
+                <li>Candidate screening</li>
+                <li>Interview scheduling</li>
+                <li>Offer management</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="integration-section" aria-label="Integrations Section">
+        <div class="container">
+          <h2>Seamless Integrations</h2>
+          <p>Connect SPI Upraisel with your existing tools and workflows for a unified HR experience.</p>
+          <div class="integration-grid">
+            <div class="integration-item">Slack</div>
+            <div class="integration-item">QuickBooks</div>
+            <div class="integration-item">Google Workspace</div>
+            <div class="integration-item">Microsoft Office</div>
+            <div class="integration-item">Salesforce</div>
+            <div class="integration-item">Workday</div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Pricing Page -->
+    <section class="page" id="pricing-page" role="region" aria-label="Pricing Page" hidden>
+      <section class="page-hero" aria-label="Pricing Hero Section">
+        <div class="container">
+          <h2>Simple, Transparent Pricing</h2>
+          <p>Choose the plan that best fits your organization's needs. All plans include our award-winning customer support.</p>
+        </div>
+      </section>
+
+      <section class="pricing-plans" aria-label="Pricing Plans">
+        <div class="container">
+          <div class="plans-grid">
+            <article class="plan-card" aria-label="Essentials Plan">
+              <h3>Essentials</h3>
+              <div class="plan-price">Contact Sales</div>
+              <p>Perfect for growing businesses</p>
+              <ul class="plan-features">
+                <li>Employee database</li>
+                <li>Document storage</li>
+                <li>Electronic signatures</li>
+                <li>Time-off tracking</li>
+              </ul>
+              <button class="plan-button" data-page="signup" type="button">Get Started</button>
+            </article>
+            <article class="plan-card popular" aria-label="Advantage Plan">
+              <div class="popular-badge">Most Popular</div>
+              <h3>Advantage</h3>
+              <div class="plan-price">Contact Sales</div>
+              <p>Most popular for mid-size companies</p>
+              <ul class="plan-features">
+                <li>Everything in Essentials</li>
+                <li>Performance management</li>
+                <li>Applicant tracking</li>
+                <li>Custom reporting</li>
+              </ul>
+              <button class="plan-button primary" data-page="signup" type="button">Get Started</button>
+            </article>
+            <article class="plan-card" aria-label="Enterprise Plan">
+              <h3>Enterprise</h3>
+              <div class="plan-price">Contact Sales</div>
+              <p>Advanced features for large organizations</p>
+              <ul class="plan-features">
+                <li>Everything in Advantage</li>
+                <li>Advanced analytics</li>
+                <li>API access</li>
+                <li>Dedicated support</li>
+              </ul>
+              <button class="plan-button" data-page="signup" type="button">Contact Sales</button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- About Page -->
+    <section class="page" id="about-page" role="region" aria-label="About Page" hidden>
+      <section class="page-hero" aria-label="About Hero Section">
+        <div class="container">
+          <h2>About SPI Upraisel</h2>
+          <p>Since 2005, we've been on a mission to set people free to do meaningful work.</p>
+          <img
+            src="https://cdn-ilcppnp.nitrocdn.com/VJUDzNiIQQCXLCqyIEYzoTTtNkzGtUWA/assets/images/optimized/rev-b858965/www.trainingatsoftpro.com/wp-content/uploads/2024/11/newmou.jpg"
+            alt="Diverse team collaborating"
+            class="page-hero-image"
+          />
+        </div>
+      </section>
+
+      <section class="company-info" aria-label="Company Information">
+        <div class="container">
+          <div class="info-grid">
+            <article class="info-item" aria-label="Founded">
+              <h3>Founded</h3>
+              <p>2005</p>
+            </article>
+            <article class="info-item" aria-label="Headquarters">
+              <h3>Headquarters</h3>
+              <p>Kapoorthala, Lucknow</p>
+            </article>
+            <article class="info-item" aria-label="Employees">
+              <h3>Employees</h3>
+              <p>1000+</p>
+            </article>
+            <article class="info-item" aria-label="Mission">
+              <h3>Mission</h3>
+              <p>To set people free to do meaningful work</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-section" aria-label="Leadership Team">
+        <div class="container">
+          <h2>Leadership Team</h2>
+          <div class="team-grid">
+            <article class="team-member" aria-label="Yashi Asthana, CEO">
+              <h4>Yashi Asthana</h4>
+              <p class="position">CEO</p>
+              <p>Leading SPI Upraisel's vision for the future of HR technology</p>
+            </article>
+            <article class="team-member" aria-label="Akshat Pathak, Head of HR">
+              <h4>Akshat Pathak</h4>
+              <p class="position">Head of HR</p>
+              <p>Championing people-first culture and employee experience</p>
+            </article>
+            <article class="team-member" aria-label="Er. Ajay Chaudhary and Er. S K Verma, Co-founders">
+              <h4>Er. Ajay Chaudhary and Er. S K Verma</h4>
+              <p class="position">Co-founders</p>
+              <p>Building innovative HR solutions since 2006</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="values-section" aria-label="Our Values">
+        <div class="container">
+          <h2>Our Values</h2>
+          <div class="values-grid">
+            <article class="value-item" aria-label="People first">People first</article>
+            <article class="value-item" aria-label="Customer obsession">Customer obsession</article>
+            <article class="value-item" aria-label="Innovation">Innovation</article>
+            <article class="value-item" aria-label="Integrity">Integrity</article>
+            <article class="value-item" aria-label="Growth mindset">Growth mindset</article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Login Page -->
+    <section class="page" id="login-page" role="region" aria-label="Login Page" hidden>
+      <section class="auth-section" aria-label="Login Form Section">
+        <div class="container">
+          <form class="auth-form login-form" aria-label="Login Form">
+            <h2>Welcome Back</h2>
+            <p>Sign in to your SPI Upraisel account</p>
+            <div class="form-group">
+              <label for="login-email">Email Address</label>
+              <input id="login-email" type="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input id="login-password" type="password" placeholder="Enter your password" required />
+            </div>
+            <div class="form-options">
+              <label class="checkbox-label">
+                <input type="checkbox" /> Remember me
+              </label>
+              <a href="#" class="forgot-link">Forgot password?</a>
+            </div>
+            <button type="submit" class="auth-button">Sign In</button>
+            <p class="auth-footer">
+              Don't have an account? <a href="#" data-page="signup">Sign up here</a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </section>
+
+    <!-- Sign Up Page -->
+    <section class="page" id="signup-page" role="region" aria-label="Sign Up Page" hidden>
+      <section class="auth-section" aria-label="Sign Up Form Section">
+        <div class="container">
+          <form class="auth-form signup-form" aria-label="Sign Up Form">
+            <h2>Get Started with SPI Upraisel</h2>
+            <p>Create your account and transform your HR processes</p>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="signup-firstname">First Name</label>
+                <input id="signup-firstname" type="text" placeholder="First name" required />
+              </div>
+              <div class="form-group">
+                <label for="signup-lastname">Last Name</label>
+                <input id="signup-lastname" type="text" placeholder="Last name" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="signup-email">Email Address</label>
+              <input id="signup-email" type="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+              <label for="signup-company">Company Name</label>
+              <input id="signup-company" type="text" placeholder="Your company name" required />
+            </div>
+            <div class="form-group">
+              <label for="signup-companysize">Company Size</label>
+              <select id="signup-companysize" required>
+                <option value="">Select company size</option>
+                <option value="1-10">1-10 employees</option>
+                <option value="11-50">11-50 employees</option>
+                <option value="51-200">51-200 employees</option>
+                <option value="201-1000">201-1000 employees</option>
+                <option value="1000+">1000+ employees</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="signup-password">Password</label>
+              <input id="signup-password" type="password" placeholder="Create a password" required />
+            </div>
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" required /> I agree to the Terms of Service and Privacy Policy
+              </label>
+            </div>
+            <button type="submit" class="auth-button">Create Account</button>
+            <p class="auth-footer">
+              Already have an account? <a href="#" data-page="login">Sign in here</a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-content">
+          <section class="footer-section" aria-label="About SPI Upraisel">
+            <h3>SPI Upraisel</h3>
+            <p>The all-in-one HR platform for growing companies.</p>
+          </section>
+          <section class="footer-section" aria-label="Product Links">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#">Core HR</a></li>
+              <li><a href="#">Payroll</a></li>
+              <li><a href="#">Time Tracking</a></li>
+              <li><a href="#">Benefits</a></li>
+            </ul>
+          </section>
+          <section class="footer-section" aria-label="Company Links">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#" data-page="about">About</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </section>
+          <section class="footer-section" aria-label="Resources Links">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">API</a></li>
+              <li><a href="#">Security</a></li>
+            </ul>
+          </section>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 SPI Upraisel LLC. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
